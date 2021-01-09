@@ -1,7 +1,7 @@
-# Objet 
+### Objet 
 Le module permet d'extraire les données d'un fichier csv.
 
-# Règles
+### Règles
 En argument, il convient de préciser la commande associée au type de format du fichier csv que l'on veut lire...
 * le format du fichier se définit par la présence de n champs
 * le format du fichier est défini au sein d'un struct (mapping)
